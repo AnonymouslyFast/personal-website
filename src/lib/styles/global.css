@@ -1,58 +1,34 @@
 :root {
-    /* Backgrounds */
-    --color-bg-page:    #080C14;
-    --color-bg-card:    #0D1929;
-    --color-bg-subtle:  #0F1E33;
+    --page-background: rgb(35 34 34);
+    --main-text-color: rgb(204 204 204);
+    --subtle-text-color: rgb(154 153 153);
 
-    /* Borders */
-    --color-border:        #1E2D42;
-    --color-border-subtle: #152236;
+    --card-background: rgb(52 52 52);
+    --card-width: 70vw;
+    --card-height: 70vh;
+    --card-border-radius: 1vw;
+    --card-box-shadow: var(--page-background) 3px 3px 6px 0px inset, var(--page-background) -3px -3px 6px 1px inset;
 
-    /* Text */
-    --color-text-primary:  #D0E8FF;
-    --color-text-muted:    #5B7FA3;
-    --color-text-disabled: #2A4060;
+    --elevated-box-shadow: rgba(0, 0, 0, 0.56) 0px 22px 70px 4px;
 
-    /* Accents */
-    --color-accent-blue: #58A6FF;
-    --color-accent-cyan: #4DD9C0;
+    --showcase-card-boxshadow: var(--card-background) 0px 0px 5px 0px, var(--card-background) 0px 0px 1px 0px;
 
-    /* Shadows */
-    --shadow-card:     0 8px 40px rgba(0, 0, 0, 0.7);
-    --shadow-elevated: 0 12px 60px rgba(0, 0, 0, 0.75);
+    --card-background-subtle: rgb(94 94 94);
+    --card-box-shadow-subtle:  var(--card-background) 3px 3px 6px 0px inset, var(--card-background) -3px -3px 6px 1px inset;
 
-    /* Primary button */
-    --btn-primary-bg:       #58A6FF;
-    --btn-primary-bg-hover: #79BAFF;
-    --btn-primary-text:     #080C14;
+    --card-box-shadow-light: var(--card-background-subtle) 3px 3px 6px 0px inset, var(--card-background-subtle) -3px -3px 6px 1px inset;
 
-    /* Secondary button */
-    --btn-secondary-bg:       #0F1E33;
-    --btn-secondary-bg-hover: #1A2E4A;
-    --btn-secondary-text:     #D0E8FF;
-    --btn-secondary-border:   #1E2D42;
+    --border-color: rgb(65 64 64);
+    --border-color-light: rgb(86 84 84);
 
-    /* Ghost button */
-    --btn-ghost-bg:       transparent;
-    --btn-ghost-bg-hover: rgba(88, 166, 255, 0.08);
-    --btn-ghost-text:     #58A6FF;
-    --btn-ghost-border:   #2A4A6E;
+    --button-background-color: rgb(65 64 64);
+    --button-background-hover: rgb(86 84 84);
+    --button-background-active: rgb(86 84 84);
+    --button-boxshadow:  var(--card-background-subtle) 3px 3px 6px 0px inset, var(--card-background) -3px -3px 6px 1px inset;
+    --button-boxshadow-hover: var(--button-background-hover) 3px 3px 6px 0px inset, var(--card-background-subtle) -3px -3px 6px 1px inset;
+    --button-boxshadow-active: var(--card-background) 3px 3px 6px 0px inset, var(--card-background-subtle) -3px -3px 6px 1px inset;
 
-    /* Danger button */
-    --btn-danger-bg:       #8B2020;
-    --btn-danger-bg-hover: #A32828;
-    --btn-danger-text:     #FFD0D0;
 
-    /* Success button */
-    --btn-success-bg:       #0D3330;
-    --btn-success-bg-hover: #124540;
-    --btn-success-text:     #4DD9C0;
-
-    /* Shared */
-    --btn-border-radius:    1.5vw;
-    --btn-padding:          10px 20px;
-    --btn-font-weight:      500;
-    --btn-disabled-opacity: 0.4;
 }
 
 
@@ -63,10 +39,19 @@
 body {
     margin: 0;
     min-height: 80vh;
-    background: var(--color-bg-page);
+
+    background-color: var(--page-background);
+
+    background-image:
+            linear-gradient(rgba(255, 255, 255, 0.0125) 2px, transparent 2px),
+            linear-gradient(90deg, rgba(255, 255, 255, 0.0125) 2px, transparent 2px);
+
+    background-size: 40px 40px;
 
     font-family: "Geist", sans-serif;
-    color: var(--color-text-primary);
+    color: var(--main-text-color);
+
+    overflow: hidden;
 
 
     display: grid;

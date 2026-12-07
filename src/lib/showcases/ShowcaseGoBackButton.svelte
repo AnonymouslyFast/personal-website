@@ -18,19 +18,29 @@
         align-items: center;
         flex-shrink: 0;
         padding-top: 2rem;
-    }
+        padding-bottom: 1rem;
 
-    .container button {
-        width: 20%;
-        padding: 1rem;
-        background-color: var(--btn-ghost-bg);
-        border: 1px solid var(--btn-ghost-border);
-        border-radius: 0.5vw;
-        color: var(--btn-ghost-text);
-    }
+        button {
+            width: 20%;
+            height: fit-content;
+            background-color: var(--button-background-color);
+            border-radius: 0.5vw;
+            padding: 0.5rem;
+            box-shadow: var(--button-boxshadow);
+            color: var(--main-text-color);
+        }
 
-    .container button:hover {
-        background-color: var(--btn-ghost-bg-hover);
-        cursor: pointer;
+        button:hover {
+            background-color: var(--button-background-hover);
+            box-shadow: var(--button-boxshadow-hover);
+            transition: ease-in-out 0.2s;
+            cursor: pointer;
+        }
+
+        button:active {
+            background-color: var(--button-background-active);
+            box-shadow: var(--button-boxshadow-active);
+            transition: ease-in-out 0.2s;
+        }
     }
 </style>

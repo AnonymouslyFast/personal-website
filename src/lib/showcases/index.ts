@@ -6,8 +6,7 @@ import EcoZeroServerShowcase from "$lib/showcases/EcoZeroServerShowcase.svelte";
 export const showcases = [
     {
         name: "Personal Website",
-        description: "The website you're viewing right now! Went through two redesigns until I fell upon this design!" +
-            " Website is hosted on my bare metal server, and the code is all on my github.",
+        description: "The website you're viewing right now! Went through three redesigns until I fell upon this design!",
         categories: "web",
         component: PersonalWebsiteShowcase,
     },

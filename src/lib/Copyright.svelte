@@ -3,7 +3,7 @@
 </script>
 
 <footer>
-    © {year} Caleb Shearer. All rights reserved.
+   © {year} AnonymouslyFast. All rights reserved.
 </footer>
 
 <style>
@@ -13,6 +13,8 @@
        font-size: small;
        padding: 1rem;
        grid-area: footer;
+       color: var(--subtle-text-color);
+
    }
 
    @media (max-width: 900px) {

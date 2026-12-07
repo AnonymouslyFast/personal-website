@@ -25,7 +25,7 @@
 
      #navbar {
          margin-top: 2vh;
-         width: 50vw;
+         width: 60vw;
          height: fit-content;
          display: inline-flex;
          gap: 1rem;
@@ -36,10 +36,9 @@
     .nav-item {
         font-size: 1.4vw;
         width: 25%;
-        background: var(--btn-secondary-bg);
-        box-shadow: var(--shadow-card);
-        color: var(--btn-secondary-text);
-        border-radius: var(--btn-border-radius);
+        background: var(--button-background-color);
+        box-shadow: var(--button-boxshadow);
+        border-radius: var(--card-border-radius);
         text-align: center;
     }
 
@@ -48,13 +47,19 @@
         color: inherit;
     }
 
-     .active {
-         background-color: var(--btn-secondary-bg-hover);
+     .nav-item.active  {
+         background-color: var(--button-background-active);
+         box-shadow: var(--button-boxshadow-active);
+     }
+
+     .nav-item:active {
+         background-color: var(--button-background-active);
+         box-shadow: var(--button-boxshadow-active);
      }
 
      .nav-item:hover {
          transition: ease-in 0.2s;
-         background-color: var(--btn-secondary-bg-hover);
+         background-color: var(--button-background-hover);
      }
 
 
